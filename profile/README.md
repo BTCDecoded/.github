@@ -1,21 +1,16 @@
 # Bitcoin Commons
 
-> ## 🚨 **WARNING: UNRELEASED SOFTWARE**
-> 
-> **This governance system is currently UNRELEASED and UNTESTED in production.**
-> 
-> - ⚠️ **Not Yet Activated**: Governance rules are not enforced
-> - 🔧 **Test Keys Only**: No real cryptographic enforcement  
-> - 📋 **Development Phase**: System is in rapid AI-assisted development
-> - ⚡ **Use at Your Own Risk**: This is experimental software
-> 
-> **Do not deploy in production until Phase 2 activation.** See [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md) for details.
+> ## Governance is not activated
+>
+> Governance rules are not enforced. The keys are test keys. A governance signature does not block a merge.
+>
+> The `blvm` node is the product. Release status is [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md).
 
 **Coordination Without Authority: An Architectural Solution**
 
 Bitcoin Commons applies intended cryptographic enforcement to Bitcoin development governance. Built on the **BLVM** stack (specs, consensus, protocol, node) with **BLVM Specification Lock**, tests, and related tooling—verify scope in **[System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md)** and per-repo READMEs.
 
-**🌐 [thebitcoincommons.org](https://thebitcoincommons.org)** | **📚 [Documentation](https://docs.thebitcoincommons.org)** | **📜 [Compact](https://github.com/BTCDecoded/governance/blob/main/COMPACT.md)** | **📊 [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md)**
+**🌐 [thebitcoincommons.org](https://thebitcoincommons.org)** | **📚 [Documentation](https://docs.btcdecoded.org/blvm)** | **📜 [Compact](https://github.com/BTCDecoded/governance/blob/main/COMPACT.md)** | **📊 [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md)**
 
 ## What we're building
 
@@ -41,7 +36,7 @@ Together, they target Bitcoin’s governance asymmetry through **transparent rul
 
 **Phase 1: Infrastructure Complete** ✅
 
-All core components implemented. Governance not yet activated. Production deployment pending Phase 2 activation.
+The node is the beta product. Governance is not activated. Governance activation waits on Phase 2.
 
 ## Repositories
 
@@ -57,15 +52,15 @@ All core components implemented. Governance not yet activated. Production deploy
 - [`blvm`](https://github.com/BTCDecoded/blvm) - Binary wrapper
 
 ### Official Modules
-- [`blvm-governance`](https://github.com/BTCDecoded/blvm-governance) - Governance module ([docs](https://docs.thebitcoincommons.org/modules/governance.html))
-- [`blvm-lightning`](https://github.com/BTCDecoded/blvm-lightning) - Lightning Network integration ([docs](https://docs.thebitcoincommons.org/modules/lightning.html))
-- [`blvm-mesh`](https://github.com/BTCDecoded/blvm-mesh) - Mesh networking module ([docs](https://docs.thebitcoincommons.org/modules/mesh.html))
-- [`blvm-stratum-v2`](https://github.com/BTCDecoded/blvm-stratum-v2) - Stratum V2 mining protocol ([docs](https://docs.thebitcoincommons.org/modules/stratum-v2.html))
+- [`blvm-governance`](https://github.com/BTCDecoded/blvm-governance) - Governance module ([docs](https://docs.btcdecoded.org/blvm/modules/governance-module.html))
+- [`blvm-lightning`](https://github.com/BTCDecoded/blvm-lightning) - Lightning Network integration ([docs](https://docs.btcdecoded.org/blvm/modules/lightning.html))
+- [`blvm-mesh`](https://github.com/BTCDecoded/blvm-mesh) - Mesh networking module ([docs](https://docs.btcdecoded.org/blvm/modules/mesh.html))
+- [`blvm-stratum-v2`](https://github.com/BTCDecoded/blvm-stratum-v2) - Stratum V2 mining protocol ([docs](https://docs.btcdecoded.org/blvm/modules/stratum-v2.html))
 
 ## Getting Started
 
 1. **Learn**: Visit [thebitcoincommons.org](https://thebitcoincommons.org) to understand the governance model and principles
-2. **Read**: [Documentation](https://docs.thebitcoincommons.org) for technical details
+2. **Read**: [Documentation](https://docs.btcdecoded.org/blvm) for technical details
 3. **Install**: Pre-built **`blvm`** binaries and packages — **[GitHub Releases (blvm)](https://github.com/BTCDecoded/blvm/releases)**; install walkthrough: [btcdecoded.org/install](https://btcdecoded.org/install)
 4. **Explore**: Browse repository READMEs for component-specific information
 5. **Status**: Check [SYSTEM_STATUS.md](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md) for verified implementation status
