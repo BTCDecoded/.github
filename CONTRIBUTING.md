@@ -1,12 +1,12 @@
 # Contributing to BTCDecoded
 
-Thank you for your interest in contributing to Bitcoin Commons! This is a brief overview. For comprehensive contributing guidelines, see the [BLVM Documentation](https://docs.thebitcoincommons.org/development/contributing.html).
+Thank you for your interest in contributing to Bitcoin Commons! This is a brief overview. For comprehensive contributing guidelines, see the [BLVM Documentation](https://docs.btcdecoded.org/blvm/development/contributing.html).
 
 ## Quick Links
 
-- **[Complete Contributing Guide](https://docs.thebitcoincommons.org/development/contributing.html)** - Full developer workflow, testing, PR process
-- **[PR Process](https://docs.thebitcoincommons.org/development/pr-process.html)** - Governance tiers, review process, signature requirements
-- **[CI/CD Workflows](https://docs.thebitcoincommons.org/development/ci-cd-workflows.html)** - What happens when you push code
+- **[Complete Contributing Guide](https://docs.btcdecoded.org/blvm/development/contributing.html)** - Full developer workflow, testing, PR process
+- **[PR Process](https://docs.btcdecoded.org/blvm/development/pr-process.html)** - Governance tiers, review process, signature requirements
+- **[CI/CD Workflows](https://docs.btcdecoded.org/blvm/development/ci-cd-workflows.html)** - What happens when you push code
 
 ## Code of Conduct
 
@@ -31,17 +31,17 @@ Each repository may have specific guidelines. Check the repository's `CONTRIBUTI
 
 ## Getting Help
 
-- **Documentation**: [docs.thebitcoincommons.org](https://docs.thebitcoincommons.org)
+- **Documentation**: [docs.btcdecoded.org/blvm](https://docs.btcdecoded.org/blvm)
 - **Issues**: Use GitHub issues for bugs and feature requests
 - **Discussions**: Use GitHub discussions for questions
 - **Security**: See [SECURITY.md](SECURITY.md) for security issues
 
 ## See Also
 
-For detailed information, see the [BLVM Documentation](https://docs.thebitcoincommons.org):
-- [Contributing Guide](https://docs.thebitcoincommons.org/development/contributing.html) - Complete developer workflow
-- [PR Process](https://docs.thebitcoincommons.org/development/pr-process.html) - Pull request review process
-- [CI/CD Workflows](https://docs.thebitcoincommons.org/development/ci-cd-workflows.html) - Continuous integration
-- [Testing Infrastructure](https://docs.thebitcoincommons.org/development/testing.html) - Testing guides
+For detailed information, see the [BLVM Documentation](https://docs.btcdecoded.org/blvm):
+- [Contributing Guide](https://docs.btcdecoded.org/blvm/development/contributing.html) - Complete developer workflow
+- [PR Process](https://docs.btcdecoded.org/blvm/development/pr-process.html) - Pull request review process
+- [CI/CD Workflows](https://docs.btcdecoded.org/blvm/development/ci-cd-workflows.html) - Continuous integration
+- [Testing Infrastructure](https://docs.btcdecoded.org/blvm/development/testing.html) - Testing guides
 
 Thank you for contributing to BTCDecoded!

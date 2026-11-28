@@ -2,7 +2,7 @@
 
 ## ⚠️ CRITICAL WARNING
 
-**This governance system is currently UNRELEASED and UNTESTED in production.**
+**Governance is not activated.** The `blvm` node is the product. Release status is [SYSTEM_STATUS.md](SYSTEM_STATUS.md).
 
 ## Current Status
 
@@ -10,7 +10,7 @@
 - ✅ **Core Infrastructure**: All major components implemented
 - ✅ **Database Schema**: Complete with migrations
 - ✅ **Governance Fork**: Export and adoption tracking
-- ✅ **GitHub Integration**: Status checks and merge blocking
+- ✅ **GitHub Integration**: The app can post a status. It does not block a merge.
 - ✅ **Comprehensive Testing**: Full test suite implemented
 - ⚠️ **NOT ACTIVATED**: Governance rules are not enforced
 - 🔧 **Test Keys Only**: No real cryptographic enforcement

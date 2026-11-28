@@ -62,7 +62,7 @@ Include the following information:
 - **In Scope**: Node security, RPC security, storage security
 - **Out of Scope**: Wallet security, key management
 
-**Important**: This implementation is designed for pre-production testing and development. Additional hardening is required for production mainnet use.
+**Important**: This policy covers the node. Release status is [SYSTEM_STATUS.md](SYSTEM_STATUS.md). Governance enforcement is off.
 
 ## Security Considerations
 

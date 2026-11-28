@@ -1,21 +1,20 @@
 # BLVM and Bitcoin Commons System Status
 
-**Last Verified**: 2026-11-19  
-**Status**: Phase 1 (Infrastructure Building) - Not Yet Activated
+**Last Verified**: 2026-11-28  
+**Status**: Phase 1 for governance. The node is the beta product.
 
-The phase timeline below was revised on 2026-11-11 and is kept as written then. On 2026-11-19 the component inventory was re-checked from shallow clones of the public BTCDecoded repositories: Rust file counts under each crate's primary `src/` and `tests/` directories, public modules listed in `lib.rs`, CLI binaries and dependency pins in `Cargo.toml`, SQL migrations in blvm-commons, and a spot-check of the blvm-commons enforcement caveats already in this file. This pass did not re-run test suites or measure line coverage.
+The component inventory below was re-checked on 2026-11-19. This pass did not re-count files. On 2026-11-28 the beta node gates and governance enforcement were checked. This pass did not re-run test suites.
 
 ## Executive Summary
 
-**BLVM** is the Bitcoin implementation (blvm-consensus, blvm-protocol, blvm-node, blvm-sdk, and the runtime modules). **Bitcoin Commons** is the governance framework (the governance model in the `governance` repository, and the blvm-commons app). The system is in **Phase 1 (Infrastructure Building)**. Core repositories exist and contain substantial source and tests, but governance rules are **not yet enforced** and the system uses **test keys only**.
+**BLVM** is the Bitcoin implementation. The `blvm` node is the beta product (`v0.3.0-beta.9`). Full chain is Cleared through the Extra cache tip, about block 912723. Soak stays Open. **Bitcoin Commons** is the governance framework. Governance is **Phase 1**: the rules are not enforced, and the keys are test keys.
 
 ### Current Phase: Phase 1 (Infrastructure Building)
 
 - ⚠️ **Not Yet Activated**: Governance rules are not enforced
 - 🔧 **Test Keys Only**: No real cryptographic enforcement
-- 📋 **Development Phase**: System is in rapid AI-assisted development
 
-**Timeline:** Activation begins as BLVM moves from alpha to beta, on no fixed timeline. Phase 1 is current. Infrastructure is built, and governance rules are not enforced. Phase 2 begins with community validation and adoption, not on a calendar date. Phase 3 is later operation after that, with no fixed date.
+**Timeline:** The node is already on beta tags. Governance activation is not on a calendar. Phase 1 is current for governance, and the rules are not enforced. Phase 2 begins with community validation and adoption. Phase 3 is later operation after that, with no fixed date.
 
 ---
 
@@ -613,7 +612,7 @@ From the `governance` repository README as of the 2026-11-19 clone:
 - Battle testing
 - Community validation
 
-**Timeline**: Activation begins as BLVM moves from alpha to beta, on no fixed timeline, and only with community validation and adoption.
+**Timeline**: The node is already on beta tags. Governance activation is not on a calendar, and it waits on community validation and adoption.
 
 ---
 
