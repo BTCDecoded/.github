@@ -10,10 +10,9 @@ BTCDecoded builds:
 **Bitcoin Commons** publishes the spec and its governance model. It is not another name for BLVM. [thebitcoincommons.org](https://thebitcoincommons.org)
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/brand/btcdecoded-stacked-lockup-on-dark.svg?raw=true">
-    <img alt="BTCDecoded" src="../assets/brand/btcdecoded-stacked-lockup-on-light.svg?raw=true" width="420">
-  </picture>
+  <a href="https://btcdecoded.org/">
+    <img alt="BTCDecoded" src="https://raw.githubusercontent.com/BTCDecoded/.github/main/assets/brand/btcdecoded-profile-banner.png" width="420" height="102">
+  </a>
 </p>
 
 > ## Governance is not activated
