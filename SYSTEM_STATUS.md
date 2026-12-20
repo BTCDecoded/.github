@@ -7,7 +7,7 @@ The component inventory below was re-checked on 2026-11-19. This pass did not re
 
 ## Executive Summary
 
-**BLVM** is the Bitcoin implementation. The `blvm` node is the beta product (`v0.3.0-beta.9`). Full chain is Cleared through the Extra cache tip, about block 912723. Soak stays Open. **Bitcoin Commons** is the governance framework. Governance is **Phase 1**: the rules are not enforced, and the keys are test keys.
+**BLVM** is the Bitcoin implementation. The `blvm` node is the beta product (`v0.3.0-rc.7`). Full chain is Cleared through the Extra cache tip, about block 912723. Soak stays Open. **Bitcoin Commons** is the governance framework. Governance is **Phase 1**: the rules are not enforced, and the keys are test keys.
 
 ### Current Phase: Phase 1 (Infrastructure Building)
 
@@ -122,7 +122,7 @@ File counts below are `.rs` files under each repository's primary `src/` and `te
 **Key Features** (present in the tree; this pass did not re-run the tests that exercise them):
 
 - Block validation (uses blvm-consensus via blvm-protocol)
-- Storage layer (`src/storage`; feature-gated backends include redb, sled, rocksdb, and heed3)
+- Storage layer (`src/storage`; feature-gated backends include redb, rocksdb, and heed3)
 - P2P networking with a transport abstraction (`tcp_transport`, `quinn_transport`, and optional `iroh_transport`)
 - RPC interface (JSON-RPC; optional `rest-api` feature)
 - Optional `bip70-http` feature (requires `rest-api`)
