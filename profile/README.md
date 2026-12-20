@@ -1,22 +1,34 @@
 # BTCDecoded
 
+**The cited record of Bitcoin.** Search. Read. Verify.
+
+BTCDecoded builds:
+
+- **Intelligence** gives search and cited answers from Bitcoin's public record. [btcdecoded.org/intelligence](https://btcdecoded.org/intelligence/)
+- **BLVM** is an independent Bitcoin full node that implements the Bitcoin Commons spec. [btcdecoded.org/install](https://btcdecoded.org/install/)
+
+**Bitcoin Commons** publishes the spec and its governance model. It is not another name for BLVM. [thebitcoincommons.org](https://thebitcoincommons.org)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/brand/btcdecoded-stacked-lockup-on-dark.svg?raw=true">
+    <img alt="BTCDecoded" src="../assets/brand/btcdecoded-stacked-lockup-on-light.svg?raw=true" width="420">
+  </picture>
+</p>
+
 > ## Governance is not activated
 >
 > Governance rules are not enforced. The keys are test keys. A governance signature does not block a merge.
 >
-> The `blvm` node is the product. Release status is [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md).
-
-This organization holds the BLVM stack, its modules, and the subjects that sit under that work.
-
-**Bitcoin Commons** is one of those subjects. It is the forkable governance framework, the [Bitcoin Commons Compact](https://github.com/BTCDecoded/governance/blob/main/COMPACT.md), and the site at [thebitcoincommons.org](https://thebitcoincommons.org). The technical rules live in the [governance](https://github.com/BTCDecoded/governance) repository. Governance activation waits on Phase 2.
+> Release status is [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md).
 
 **🌐 [btcdecoded.org](https://btcdecoded.org)** | **📚 [Documentation](https://docs.btcdecoded.org/blvm)** | **📜 [Compact](https://github.com/BTCDecoded/governance/blob/main/COMPACT.md)** | **📊 [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md)**
 
 ## The work
 
-**BLVM** is the stack and the node. Specifications and implementations for a Bitcoin-compatible node: the Orange Paper, [blvm-consensus](https://github.com/BTCDecoded/blvm-consensus), [blvm-spec-lock](https://github.com/BTCDecoded/blvm-spec-lock), and the rest of the tiered stack below. Scope is in [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md) and in each repository README.
+**BLVM** is the node and its stack: [blvm-consensus](https://github.com/BTCDecoded/blvm-consensus), [blvm-spec-lock](https://github.com/BTCDecoded/blvm-spec-lock), and the rest of the tiered stack below. Scope is in [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md) and in each repository README.
 
-**Bitcoin Commons**, under that stack, applies intended cryptographic enforcement to development governance, on Elinor Ostrom's commons principles. What is verified and active today is in the [Compact](https://github.com/BTCDecoded/governance/blob/main/COMPACT.md) and [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md).
+**Bitcoin Commons** publishes the written consensus rules (the Orange Paper and the Consensus Spec) and a forkable governance model built on Elinor Ostrom's commons principles. What is verified and active today is in the [Compact](https://github.com/BTCDecoded/governance/blob/main/COMPACT.md) and [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md).
 
 ## Architecture
 
